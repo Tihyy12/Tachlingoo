@@ -168,7 +168,7 @@ async function initializeAuth() {
 
   if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
     authNote.textContent =
-      "Login lintas perangkat memerlukan Supabase Project URL dan anon/public key yang valid di js/supabase-config.js.";
+      "Login lintas perangkat memerlukan Supabase Project URL dan anon/public key yang valid di supabase-config.js.";
     setAuthenticated(null);
     showMessage(
       "Autentikasi belum dikonfigurasi. Isi Project URL dan anon/public key Supabase terlebih dahulu.",
